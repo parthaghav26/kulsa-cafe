@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kulsa Cafe | 100% Pure Veg Pizza, Street Food, Tea & Shakes – Pratap Nagar, Jaipur</title>
+  <meta name="description" content="Kulsa Cafe, Sector-8, Chetak Marg, Pratap Nagar, Jaipur. 100% Pure Vegetarian pizza, street food, tea and shakes. Takeaway & home delivery. Avg. ₹100 per person." />
+  <meta name="theme-color" content="#2C1E16" />
+
+  <!-- Google Fonts (typography only – no logo/icon assets) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============ NAVBAR ============ -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <!-- Typographic wordmark only (no logo graphic) -->
+      <a href="#home" class="wordmark">KULSA<span> CAFE</span></a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#menu">Menu</a>
+        <a href="#contact">Order &amp; Contact</a>
+        <a class="btn btn-primary nav-cta" href="https://www.zomato.com/jaipur/kulsa-cafe-pratap-nagar" target="_blank" rel="noopener noreferrer">Order on Zomato</a>
+      </nav>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home">
+      <div class="container hero-inner">
+        <span class="badge-veg">100% Pure Veg</span>
+        <h1>Fresh Pure Veg Street Food, Pizza, Tea &amp; Shakes in Sector-8, Pratap Nagar</h1>
+        <p class="hero-sub">Budget-friendly bites starting at an average of <strong>₹100 per person</strong>. Quick takeaway and home delivery, from 8:30 AM daily.</p>
+        <div class="hero-cta">
+          <a href="#menu" class="btn btn-primary">Explore Menu</a>
+          <a href="https://www.zomato.com/jaipur/kulsa-cafe-pratap-nagar" target="_blank" rel="noopener noreferrer" class="btn btn-light">Order on Zomato</a>
+          <a href="tel:+919166601974" class="btn btn-outline">Call to Order</a>
+        </div>
+        <ul class="hero-chips">
+          <li>Takeaway</li>
+          <li>Home Delivery</li>
+          <li>Student Friendly</li>
+          <li>Opens 8:30 AM</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about">
+      <div class="container">
+        <h2 class="section-title">About Kulsa Cafe</h2>
+        <p class="section-lead">A small neighbourhood food stop on Chetak Marg, Pratap Nagar, run by Arun.</p>
+
+        <div class="about-grid">
+          <div class="about-text">
+            <p>Kulsa Cafe is located at 83/236, Sector-8, Chetak Marg, Pratap Nagar, Jaipur. We serve pizza, fast food, street food, tea, shakes and beverages, all prepared in a <strong>100% pure vegetarian</strong> kitchen.</p>
+            <p>We are a <strong>takeaway and delivery-only</strong> café. There is no dine-in seating, so your order is packed fresh and ready quickly. Grab it on your way, or have it delivered to your home or hostel. You can also order through Zomato.</p>
+            <p>Prices are kept pocket-friendly for students and families, at roughly ₹100 per person on average.</p>
+          </div>
+
+          <div class="highlights">
+            <div class="highlight-card">
+              <h3>100% Pure Veg</h3>
+              <p>Vegetarian-only preparation.</p>
+            </div>
+            <div class="highlight-card">
+              <h3>₹100 Average</h3>
+              <p>Budget and student friendly.</p>
+            </div>
+            <div class="highlight-card">
+              <h3>From 8:30 AM</h3>
+              <p>Breakfast, lunch &amp; dinner.</p>
+            </div>
+            <div class="highlight-card">
+              <h3>Takeaway &amp; Delivery</h3>
+              <p>No waiting for a table.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MENU ============ -->
+    <section class="section section-alt" id="menu">
+      <div class="container">
+        <h2 class="section-title">Our Menu</h2>
+        <p class="section-lead">Everything is 100% vegetarian. Pick a category to filter.</p>
+
+        <div class="filter-tabs" role="tablist" aria-label="Menu categories">
+          <button class="tab active" data-filter="all" role="tab" aria-selected="true">All</button>
+          <button class="tab" data-filter="beverages" role="tab" aria-selected="false">Tea &amp; Beverages</button>
+          <button class="tab" data-filter="shakes" role="tab" aria-selected="false">Shakes</button>
+          <button class="tab" data-filter="pizza" role="tab" aria-selected="false">Pizza</button>
+          <button class="tab" data-filter="fast" role="tab" aria-selected="false">Fast &amp; Street Food</button>
+        </div>
+
+        <!-- Menu cards are generated by script.js from the MENU_ITEMS array -->
+        <div class="menu-grid" id="menuGrid" aria-live="polite"></div>
+
+        <p class="menu-note">Items and prices shown here are indicative. Please check Zomato or call us for today's availability and latest prices.</p>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT / ORDER ============ -->
+    <section class="section" id="contact">
+      <div class="container">
+        <h2 class="section-title">Order &amp; Contact</h2>
+        <p class="section-lead">Takeaway pickup or home delivery. Send us your order or a bulk inquiry.</p>
+
+        <div class="contact-grid">
+          <!-- Contact details + map -->
+          <div class="contact-info">
+            <div class="info-card">
+              <h3>Find Us</h3>
+              <address>
+                <strong>Kulsa Cafe</strong><br />
+                83/236, Sector-8, Chetak Marg,<br />
+                Pratap Nagar, Jaipur
+              </address>
+              <p><strong>Phone / WhatsApp:</strong> <a href="tel:+919166601974">+91 91666 01974</a></p>
+              <p><strong>Opens:</strong> Daily at 8:30 AM</p>
+              <p><strong>Service:</strong> Takeaway &amp; Home Delivery (no dine-in)</p>
+              <p><a class="btn btn-primary btn-sm" href="https://www.zomato.com/jaipur/kulsa-cafe-pratap-nagar" target="_blank" rel="noopener noreferrer">Order on Zomato</a></p>
+            </div>
+
+            <div class="map-wrap">
+              <iframe
+                title="Map of Sector-8, Pratap Nagar, Jaipur"
+                src="https://www.google.com/maps?q=Sector+8+Pratap+Nagar+Jaipur&output=embed"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                allowfullscreen></iframe>
+            </div>
+          </div>
+
+          <!-- Inquiry form -->
+          <div class="form-card">
+            <h3>Takeaway / Bulk Order Inquiry</h3>
+            <form id="orderForm" novalidate>
+              <div class="form-group">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" name="name" placeholder="e.g. Rahul Sharma" autocomplete="name" />
+                <small class="error" id="nameError"></small>
+              </div>
+
+              <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" placeholder="10-digit mobile number" inputmode="numeric" autocomplete="tel" />
+                <small class="error" id="phoneError"></small>
+              </div>
+
+              <div class="form-group">
+                <span class="label">Pickup or Delivery?</span>
+                <div class="toggle" role="radiogroup" aria-label="Pickup or Delivery">
+                  <input type="radio" id="pickup" name="mode" value="Pickup" checked />
+                  <label for="pickup">Pickup</label>
+                  <input type="radio" id="delivery" name="mode" value="Delivery" />
+                  <label for="delivery">Delivery</label>
+                </div>
+              </div>
+
+              <div class="form-group hidden" id="addressGroup">
+                <label for="address">Delivery Address</label>
+                <input type="text" id="address" name="address" placeholder="House / hostel / landmark, area" autocomplete="street-address" />
+                <small class="error" id="addressError"></small>
+              </div>
+
+              <div class="form-group">
+                <label for="details">Order / Inquiry Details</label>
+                <textarea id="details" name="details" rows="4" placeholder="e.g. 2 Margherita pizzas and 3 masala chai, or bulk order for 25 people on Saturday"></textarea>
+                <small class="error" id="detailsError"></small>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-block">Submit Inquiry</button>
+            </form>
+
+            <!-- Shown after valid submit -->
+            <div class="confirmation hidden" id="confirmation" role="status" aria-live="polite">
+              <h4>Thank you, <span id="confName"></span>!</h4>
+              <p id="confText"></p>
+              <p class="conf-small">This form does not store data online. To actually place your inquiry with us, tap the WhatsApp button below, which opens a ready-made message to Kulsa Cafe.</p>
+              <div class="conf-actions">
+                <a id="whatsappBtn" class="btn btn-whatsapp" href="#" target="_blank" rel="noopener noreferrer">Send via WhatsApp</a>
+                <button type="button" class="btn btn-outline-dark" id="newInquiry">New Inquiry</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="#home" class="wordmark wordmark-footer">KULSA<span> CAFE</span></a>
+        <p>100% Pure Vegetarian pizza, street food, tea and shakes in Pratap Nagar, Jaipur. Takeaway and home delivery. Average ₹100 per person.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#contact">Order &amp; Contact</a></li>
+          <li><a href="https://www.zomato.com/jaipur/kulsa-cafe-pratap-nagar" target="_blank" rel="noopener noreferrer">Zomato</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Visit / Call</h4>
+        <p>83/236, Sector-8, Chetak Marg,<br />Pratap Nagar, Jaipur</p>
+        <p><a href="tel:+919166601974">+91 91666 01974</a></p>
+        <p>Opens daily at 8:30 AM</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; <span id="year">2026</span> Kulsa Cafe. All rights reserved. | Student web development project.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
